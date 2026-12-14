@@ -11,7 +11,7 @@ oversleeping excuse (inside the 120-character gate) to
 
 The excuse is a first-person confession with a concrete count of alarms
 and a physical twist: the cat learned the snooze button and now extorts
-the pillow. No randomness, no network, no dependencies.
+the pillow. No randomness, no network, no dependencies. It lands because the villain is small, domestic, and somehow already holding the leverage.
 
 ## Run it
 
